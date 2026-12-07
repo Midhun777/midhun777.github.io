@@ -2,14 +2,27 @@
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Midhun Mathew | Frontend Developer</title>
+    <meta name="description" content="Midhun Mathew is a frontend developer and MCA student at College of Engineering Chengannur, Kerala. Explore projects, skills, education and contact details." />
+    <meta name="author" content="Midhun Mathew" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#020617" />
+    <link rel="canonical" href="https://midhun777.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Midhun Mathew | Frontend Developer" />
+    <meta property="og:description" content="Frontend developer and MCA student building accessible, responsive web experiences." />
+    <meta property="og:url" content="https://midhun777.github.io/" />
+    <meta property="og:image" content="https://midhun777.github.io/favicon.svg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Midhun Mathew | Frontend Developer" />
+    <meta name="twitter:description" content="Explore the projects, skills and work of Midhun Mathew." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   </head>
-  <body class="bg-background text-text-main font-sans selection:bg-primary/20 selection:text-primary relative overflow-x-hidden">
+  <body class="bg-background text-text-main font-sans selection:bg-primary/20 selection:text-primary relative overflow-x-hidden">\n    <a class="skip-link" href="#main-content">Skip to main content</a>
     
     <!-- Dark Tech Backgrounds -->
     <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
@@ -22,7 +35,7 @@
 
     <div id="app">
       <!-- Floating Navigation (Dark Glass) -->
-      <nav class="fixed top-6 left-1/2 transform -translate-x-1/2 z-50 w-[90%] max-w-lg">
+      <nav aria-label="Main navigation" class="fixed top-6 left-1/2 transform -translate-x-1/2 z-50 w-[90%] max-w-lg">
         <div class="bg-surface/70 backdrop-blur-xl border border-white/10 rounded-full px-6 py-3 shadow-2xl shadow-black/20 flex justify-between items-center transition-all duration-300 hover:border-primary/30">
           <a href="#" class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent font-mono">&lt;MM /&gt;</a>
           <div class="hidden md:flex space-x-8 text-sm font-medium text-text-muted">
@@ -35,13 +48,13 @@
               Contact
             </a>
             <!-- Mobile Menu Button -->
-            <button id="mobile-menu-btn" class="md:hidden text-text-main focus:outline-none" aria-label="Toggle menu" aria-expanded="false">
+            <button id="mobile-menu-btn" class="md:hidden text-text-main focus:outline-none" aria-label="Toggle navigation menu" aria-controls="mobile-menu" aria-expanded="false">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
             </button>
           </div>
         </div>
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full mt-2 bg-surface/90 backdrop-blur-xl border border-white/10 rounded-2xl p-4 shadow-xl flex flex-col space-y-4 text-center">
+        <div id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden absolute top-full left-0 w-full mt-2 bg-surface/90 backdrop-blur-xl border border-white/10 rounded-2xl p-4 shadow-xl flex flex-col space-y-4 text-center">
           <a href="#about" class="text-text-main font-medium hover:text-primary">About</a>
           <a href="#skills" class="text-text-main font-medium hover:text-primary">Stack</a>
           <a href="#projects" class="text-text-main font-medium hover:text-primary">Work</a>
@@ -49,7 +62,7 @@
         </div>
       </nav>
 
-      <!-- Hero Section (Tech Minimalist) -->
+      <main id="main-content">\n      <!-- Hero Section (Tech Minimalist) -->
       <section class="min-h-screen flex items-center justify-center pt-20 px-4 relative">
         <div class="text-center max-w-5xl mx-auto animate-fade-in-up">
           <div class="inline-flex items-center gap-2 mb-8 px-4 py-2 rounded-full border border-primary/30 bg-primary/10 text-xs font-mono text-primary tracking-wide">
@@ -435,7 +448,7 @@
           </p>
           
           <div class="bg-surface p-8 md:p-10 rounded-3xl shadow-xl shadow-black/50 border border-white/10">
-            <form class="space-y-6 text-left">
+            <form id="contact-form" class="space-y-6 text-left">
               <div class="grid md:grid-cols-2 gap-6">
                 <div>
                   <label class="block text-sm font-bold text-text-main mb-2">Name</label>
@@ -479,8 +492,8 @@
         </div>
       </section>
 
-      <footer class="py-10 text-center border-t border-white/10 bg-surface/50 backdrop-blur-md">
-        <p class="text-text-muted text-sm">&copy; 2025 Midhun Mathew. Built with <span class="text-secondary">❤</span> and Tailwind CSS.</p>
+      </main>\n\n      <footer class="py-10 text-center border-t border-white/10 bg-surface/50 backdrop-blur-md">
+        <p class="text-text-muted text-sm">&copy; <span id="current-year">2026</span> Midhun Mathew. Built with <span class="text-secondary">❤</span> and Tailwind CSS.</p>
       </footer>
 
     </div>
